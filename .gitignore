@@ -1,0 +1,11 @@
+# Ignorar credenciales y configuraciones locales
+.env
+
+# Ignorar la carpeta de dependencias de Composer (si usas paquetes externos)
+/vendor/
+/node_modules/
+*.sql
+# Ignorar archivos temporales del sistema u ocultos
+.DS_Store
+Thumbs.db
+
